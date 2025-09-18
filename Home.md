@@ -34,7 +34,6 @@ Our app is designed for families and may be used by children under 13. We do not
 
 We do not share personal data with third parties.
 
-We may use trusted services (e.g., analytics or crash reporting) to maintain app quality. These services comply with COPPA and GDPR requirements.
 
 6. Security
 
@@ -51,4 +50,4 @@ Ask questions about how your data is used.
 8. Contact Us
 
 If you have any questions about this Privacy Policy, please contact us at:
-📧 rahul.ranjan7201@gmail.com
+ rahul.ranjan7201@gmail.com
